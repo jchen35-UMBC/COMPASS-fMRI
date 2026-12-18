@@ -1,0 +1,19 @@
+# MATLAB editor and preference files
+*.asv
+*.m~
+.matlab_pref_compass/
+
+# Temporary and local execution files
+*.tmp
+COMPASS_Run_Status.csv
+
+# Historical development material is retained locally but is not release code
+archive/
+legacy/
+diagnostics/
+experiments/
+
+# Disposable manuscript-figure builds
+figure_generation/output/
+paper_replication/output/
+release_build/

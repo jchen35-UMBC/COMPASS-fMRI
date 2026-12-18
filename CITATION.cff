@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use COMPASS-fMRI, please cite the associated manuscript."
+type: software
+version: "1.0.0"
+title: "COMPASS-fMRI: Comprehensive Multi-Pillar Assessment of Spatial Sources"
+license: BSD-3-Clause
+authors:
+  - family-names: Chen
+    given-names: Jianda
+  - family-names: Kumbasar
+    given-names: Emin Erdem
+  - family-names: Kumbasar
+    given-names: Cihan Eralp
+  - family-names: Iraji
+    given-names: Armin
+  - family-names: Calhoun
+    given-names: Vince
+  - family-names: Adali
+    given-names: Tulay
